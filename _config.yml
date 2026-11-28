@@ -1,12 +1,12 @@
 # ===== 站点信息（请按需修改） =====
 title: 奔放游民
 description: 记录技术、生活与思考
-author: bfym2025
-email: bfym2025@qq.com
-github_username: bfym2025
+author: mgym2026
+email: mgym2026@foxmail.com
+github_username: mgym2026
 
 # 用户主页仓库 <username>.github.io：url 填 https://<username>.github.io，baseurl 留空
-url: "https://bfym2025.github.io"
+url: "https://mgym2026.github.io"
 baseurl: ""
 
 lang: zh-CN
@@ -18,11 +18,13 @@ google_analytics: G-NV7T8GT5YN
 
 # ===== 评论（Giscus，基于 GitHub Discussions） =====
 # 到 https://giscus.app 填入仓库后，把生成的 data-repo-id / data-category-id 复制到这里；留空则不显示评论
+# 新仓库 mgym2026/mgym2026.github.io 需先开启 Discussions，再到 https://giscus.app
+# 用新仓库生成 repo_id / category_id 填回下面两项，否则评论区不显示。
 giscus:
-  repo: "bfym2025/bfym2025.github.io"
-  repo_id: "R_kgDOVTL9jQ"
+  repo: "mgym2026/mgym2026.github.io"
+  repo_id: ""
   category: "Announcements"
-  category_id: "DIC_kwDOVTL9jc4DJUSE"
+  category_id: ""
   lang: zh-CN
 
 # 不使用 github-pages 默认附带的 Primer 主题，样式全部来自 assets/css/swiss.css
