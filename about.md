@@ -5,4 +5,4 @@ label: About
 permalink: /about/
 ---
 
-我是奔放游民。
+我是美股游民。

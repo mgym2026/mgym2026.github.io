@@ -1,4 +1,4 @@
-# 奔放游民
+# 美股游民
 
 基于 [Jekyll](https://jekyllrb.com) + [GitHub Pages](https://pages.github.com) 的个人博客，无需任何第三方主题，开箱即用。
 
